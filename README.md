@@ -1,3 +1,4 @@
+
 # Hotel Management System
 
 Flask hotel administration application backed by Microsoft SQL Server through pyodbc and Windows Authentication.
